@@ -1,0 +1,9 @@
+{
+  "name": "@gutu-plugin/realtime-presence-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./framework/builtin-plugins/realtime-presence-core/src/host-plugin/index.ts"
+  }
+}
